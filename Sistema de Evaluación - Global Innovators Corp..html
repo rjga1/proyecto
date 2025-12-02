@@ -1,0 +1,2086 @@
+<!DOCTYPE html>
+<!-- saved from url=(0068)file:///C:/Users/MynX/AppData/Local/Temp/Rar$EXa3204.8919/index.html -->
+<html lang="es">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Evaluación - Global Innovators Corp.</title>
+    <style>
+        /* Design System CSS */
+        :root {
+            --color-white: rgba(255, 255, 255, 1);
+            --color-black: rgba(0, 0, 0, 1);
+            --color-cream-50: rgba(252, 252, 249, 1);
+            --color-cream-100: rgba(255, 255, 253, 1);
+            --color-gray-200: rgba(245, 245, 245, 1);
+            --color-gray-300: rgba(167, 169, 169, 1);
+            --color-gray-400: rgba(119, 124, 124, 1);
+            --color-slate-500: rgba(98, 108, 113, 1);
+            --color-brown-600: rgba(94, 82, 64, 1);
+            --color-charcoal-700: rgba(31, 33, 33, 1);
+            --color-charcoal-800: rgba(38, 40, 40, 1);
+            --color-slate-900: rgba(19, 52, 59, 1);
+            --color-teal-300: rgba(50, 184, 198, 1);
+            --color-teal-400: rgba(45, 166, 178, 1);
+            --color-teal-500: rgba(33, 128, 141, 1);
+            --color-teal-600: rgba(29, 116, 128, 1);
+            --color-teal-700: rgba(26, 104, 115, 1);
+            --color-teal-800: rgba(41, 150, 161, 1);
+            --color-red-400: rgba(255, 84, 89, 1);
+            --color-red-500: rgba(192, 21, 47, 1);
+            --color-orange-400: rgba(230, 129, 97, 1);
+            --color-orange-500: rgba(168, 75, 47, 1);
+            --color-brown-600-rgb: 94, 82, 64;
+            --color-teal-500-rgb: 33, 128, 141;
+            --color-slate-900-rgb: 19, 52, 59;
+            --color-slate-500-rgb: 98, 108, 113;
+            --color-red-500-rgb: 192, 21, 47;
+            --color-red-400-rgb: 255, 84, 89;
+            --color-orange-500-rgb: 168, 75, 47;
+            --color-orange-400-rgb: 230, 129, 97;
+            --color-bg-1: rgba(59, 130, 246, 0.08);
+            --color-bg-2: rgba(245, 158, 11, 0.08);
+            --color-bg-3: rgba(34, 197, 94, 0.08);
+            --color-bg-4: rgba(239, 68, 68, 0.08);
+            --color-bg-5: rgba(147, 51, 234, 0.08);
+            --color-bg-6: rgba(249, 115, 22, 0.08);
+            --color-bg-7: rgba(236, 72, 153, 0.08);
+            --color-bg-8: rgba(6, 182, 212, 0.08);
+            --color-background: var(--color-cream-50);
+            --color-surface: var(--color-cream-100);
+            --color-text: var(--color-slate-900);
+            --color-text-secondary: var(--color-slate-500);
+            --color-primary: var(--color-teal-500);
+            --color-primary-hover: var(--color-teal-600);
+            --color-primary-active: var(--color-teal-700);
+            --color-secondary: rgba(var(--color-brown-600-rgb), 0.12);
+            --color-secondary-hover: rgba(var(--color-brown-600-rgb), 0.2);
+            --color-secondary-active: rgba(var(--color-brown-600-rgb), 0.25);
+            --color-border: rgba(var(--color-brown-600-rgb), 0.2);
+            --color-btn-primary-text: var(--color-cream-50);
+            --color-card-border: rgba(var(--color-brown-600-rgb), 0.12);
+            --color-card-border-inner: rgba(var(--color-brown-600-rgb), 0.12);
+            --color-error: var(--color-red-500);
+            --color-success: var(--color-teal-500);
+            --color-warning: var(--color-orange-500);
+            --color-info: var(--color-slate-500);
+            --color-focus-ring: rgba(var(--color-teal-500-rgb), 0.4);
+            --color-select-caret: rgba(var(--color-slate-900-rgb), 0.8);
+            --focus-ring: 0 0 0 3px var(--color-focus-ring);
+            --focus-outline: 2px solid var(--color-primary);
+            --status-bg-opacity: 0.15;
+            --status-border-opacity: 0.25;
+            --select-caret-light: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23134252' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            --select-caret-dark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23f5f5f5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            --color-success-rgb: 33, 128, 141;
+            --color-error-rgb: 192, 21, 47;
+            --color-warning-rgb: 168, 75, 47;
+            --color-info-rgb: 98, 108, 113;
+            --font-family-base: "FKGroteskNeue", "Geist", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            --font-family-mono: "Berkeley Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            --font-size-xs: 11px;
+            --font-size-sm: 12px;
+            --font-size-base: 14px;
+            --font-size-md: 14px;
+            --font-size-lg: 16px;
+            --font-size-xl: 18px;
+            --font-size-2xl: 20px;
+            --font-size-3xl: 24px;
+            --font-size-4xl: 30px;
+            --font-weight-normal: 400;
+            --font-weight-medium: 500;
+            --font-weight-semibold: 550;
+            --font-weight-bold: 600;
+            --line-height-tight: 1.2;
+            --line-height-normal: 1.5;
+            --letter-spacing-tight: -0.01em;
+            --space-0: 0;
+            --space-1: 1px;
+            --space-2: 2px;
+            --space-4: 4px;
+            --space-6: 6px;
+            --space-8: 8px;
+            --space-10: 10px;
+            --space-12: 12px;
+            --space-16: 16px;
+            --space-20: 20px;
+            --space-24: 24px;
+            --space-32: 32px;
+            --radius-sm: 6px;
+            --radius-base: 8px;
+            --radius-md: 10px;
+            --radius-lg: 12px;
+            --radius-full: 9999px;
+            --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.02);
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+            --shadow-inset-sm: inset 0 1px 0 rgba(255, 255, 255, 0.15), inset 0 -1px 0 rgba(0, 0, 0, 0.03);
+            --duration-fast: 150ms;
+            --duration-normal: 250ms;
+            --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+            --container-sm: 640px;
+            --container-md: 768px;
+            --container-lg: 1024px;
+            --container-xl: 1280px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --color-gray-400-rgb: 119, 124, 124;
+                --color-teal-300-rgb: 50, 184, 198;
+                --color-gray-300-rgb: 167, 169, 169;
+                --color-gray-200-rgb: 245, 245, 245;
+                --color-bg-1: rgba(29, 78, 216, 0.15);
+                --color-bg-2: rgba(180, 83, 9, 0.15);
+                --color-bg-3: rgba(21, 128, 61, 0.15);
+                --color-bg-4: rgba(185, 28, 28, 0.15);
+                --color-bg-5: rgba(107, 33, 168, 0.15);
+                --color-bg-6: rgba(194, 65, 12, 0.15);
+                --color-bg-7: rgba(190, 24, 93, 0.15);
+                --color-bg-8: rgba(8, 145, 178, 0.15);
+                --color-background: var(--color-charcoal-700);
+                --color-surface: var(--color-charcoal-800);
+                --color-text: var(--color-gray-200);
+                --color-text-secondary: rgba(var(--color-gray-300-rgb), 0.7);
+                --color-primary: var(--color-teal-300);
+                --color-primary-hover: var(--color-teal-400);
+                --color-primary-active: var(--color-teal-800);
+                --color-secondary: rgba(var(--color-gray-400-rgb), 0.15);
+                --color-secondary-hover: rgba(var(--color-gray-400-rgb), 0.25);
+                --color-secondary-active: rgba(var(--color-gray-400-rgb), 0.3);
+                --color-border: rgba(var(--color-gray-400-rgb), 0.3);
+                --color-error: var(--color-red-400);
+                --color-success: var(--color-teal-300);
+                --color-warning: var(--color-orange-400);
+                --color-info: var(--color-gray-300);
+                --color-focus-ring: rgba(var(--color-teal-300-rgb), 0.4);
+                --color-btn-primary-text: var(--color-slate-900);
+                --color-card-border: rgba(var(--color-gray-400-rgb), 0.2);
+                --color-card-border-inner: rgba(var(--color-gray-400-rgb), 0.15);
+                --shadow-inset-sm: inset 0 1px 0 rgba(255, 255, 255, 0.1), inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+                --button-border-secondary: rgba(var(--color-gray-400-rgb), 0.2);
+                --color-border-secondary: rgba(var(--color-gray-400-rgb), 0.2);
+                --color-select-caret: rgba(var(--color-gray-200-rgb), 0.8);
+                --color-success-rgb: var(--color-teal-300-rgb);
+                --color-error-rgb: var(--color-red-400-rgb);
+                --color-warning-rgb: var(--color-orange-400-rgb);
+                --color-info-rgb: var(--color-gray-300-rgb);
+            }
+        }
+
+        @font-face {
+            font-family: 'FKGroteskNeue';
+            src: url('https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2') format('woff2');
+        }
+
+        html {
+            font-size: var(--font-size-base);
+            font-family: var(--font-family-base);
+            line-height: var(--line-height-normal);
+            color: var(--color-text);
+            background-color: var(--color-background);
+            -webkit-font-smoothing: antialiased;
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: inherit;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            margin: 0;
+            font-weight: var(--font-weight-semibold);
+            line-height: var(--line-height-tight);
+            color: var(--color-text);
+            letter-spacing: var(--letter-spacing-tight);
+        }
+
+        h1 {
+            font-size: var(--font-size-4xl);
+        }
+
+        h2 {
+            font-size: var(--font-size-3xl);
+        }
+
+        h3 {
+            font-size: var(--font-size-2xl);
+        }
+
+        h4 {
+            font-size: var(--font-size-xl);
+        }
+
+        h5 {
+            font-size: var(--font-size-lg);
+        }
+
+        h6 {
+            font-size: var(--font-size-md);
+        }
+
+        p {
+            margin: 0 0 var(--space-16) 0;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: var(--space-10) var(--space-20);
+            border-radius: var(--radius-base);
+            font-size: var(--font-size-base);
+            font-weight: 500;
+            line-height: 1.5;
+            cursor: pointer;
+            transition: all var(--duration-normal) var(--ease-standard);
+            border: none;
+            text-decoration: none;
+            position: relative;
+            min-height: 44px;
+        }
+
+        .btn:focus-visible {
+            outline: none;
+            box-shadow: var(--focus-ring);
+        }
+
+        .btn--primary {
+            background: var(--color-primary);
+            color: var(--color-btn-primary-text);
+        }
+
+        .btn--primary:hover {
+            background: var(--color-primary-hover);
+        }
+
+        .btn--primary:active {
+            background: var(--color-primary-active);
+        }
+
+        .btn--secondary {
+            background: var(--color-secondary);
+            color: var(--color-text);
+        }
+
+        .btn--secondary:hover {
+            background: var(--color-secondary-hover);
+        }
+
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .form-control {
+            display: block;
+            width: 100%;
+            padding: var(--space-10) var(--space-12);
+            font-size: var(--font-size-md);
+            line-height: 1.5;
+            color: var(--color-text);
+            background-color: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-base);
+            transition: border-color var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard);
+            min-height: 44px;
+        }
+
+        select.form-control {
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            background-image: var(--select-caret-light);
+            background-repeat: no-repeat;
+            background-position: right var(--space-12) center;
+            background-size: 16px;
+            padding-right: var(--space-32);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            select.form-control {
+                background-image: var(--select-caret-dark);
+            }
+        }
+
+        .form-control:focus {
+            border-color: var(--color-primary);
+            outline: var(--focus-outline);
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: var(--space-8);
+            font-weight: var(--font-weight-medium);
+            font-size: var(--font-size-sm);
+        }
+
+        .form-group {
+            margin-bottom: var(--space-16);
+        }
+
+        .card {
+            background-color: var(--color-surface);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--color-card-border);
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+        }
+
+        /* Custom Application Styles */
+        .app-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: var(--space-16);
+        }
+
+        .main-layout {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--space-24);
+        }
+
+        @media (min-width: 1024px) {
+            .main-layout {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .section-title {
+            font-size: var(--font-size-2xl);
+            margin-bottom: var(--space-16);
+            padding: var(--space-16);
+            background: var(--color-bg-1);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            gap: var(--space-8);
+        }
+
+        .header {
+            text-align: center;
+            padding: var(--space-24) var(--space-16);
+            background: var(--color-surface);
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--space-24);
+            border: 1px solid var(--color-card-border);
+        }
+
+        .header h1 {
+            font-size: var(--font-size-3xl);
+            margin-bottom: var(--space-8);
+        }
+
+        .header p {
+            color: var(--color-text-secondary);
+            margin: 0;
+        }
+
+        /* Stepper */
+        .stepper {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: var(--space-32);
+            position: relative;
+            overflow-x: auto;
+            padding-bottom: var(--space-8);
+        }
+
+        .stepper::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--color-border);
+            z-index: 0;
+        }
+
+        .step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+            min-width: 80px;
+            flex: 1;
+        }
+
+        .step-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--color-surface);
+            border: 2px solid var(--color-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: var(--font-weight-semibold);
+            margin-bottom: var(--space-8);
+            transition: all var(--duration-normal) var(--ease-standard);
+        }
+
+        .step.active .step-circle {
+            background: var(--color-primary);
+            color: var(--color-btn-primary-text);
+            border-color: var(--color-primary);
+        }
+
+        .step.completed .step-circle {
+            background: var(--color-success);
+            color: var(--color-btn-primary-text);
+            border-color: var(--color-success);
+        }
+
+        .step-label {
+            font-size: var(--font-size-xs);
+            text-align: center;
+            color: var(--color-text-secondary);
+            line-height: 1.2;
+        }
+
+        .step.active .step-label {
+            color: var(--color-primary);
+            font-weight: var(--font-weight-medium);
+        }
+
+        /* Form Card */
+        .form-card {
+            background: var(--color-surface);
+            border-radius: var(--radius-lg);
+            padding: var(--space-24);
+            border: 1px solid var(--color-card-border);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .form-card h2 {
+            margin-bottom: var(--space-24);
+            padding-bottom: var(--space-16);
+            border-bottom: 1px solid var(--color-card-border-inner);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--space-16);
+            margin-bottom: var(--space-16);
+        }
+
+        @media (min-width: 640px) {
+            .form-row {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .form-row.single {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .required {
+            color: var(--color-error);
+        }
+
+        .error-message {
+            color: var(--color-error);
+            font-size: var(--font-size-sm);
+            margin-top: var(--space-4);
+        }
+
+        /* Score Input */
+        .score-group {
+            display: flex;
+            align-items: center;
+            gap: var(--space-12);
+            padding: var(--space-12);
+            background: var(--color-bg-1);
+            border-radius: var(--radius-base);
+            margin-bottom: var(--space-12);
+        }
+
+        .score-group label {
+            flex: 1;
+            margin: 0;
+            font-size: var(--font-size-sm);
+        }
+
+        .score-input {
+            width: 80px;
+            text-align: center;
+        }
+
+        .max-points {
+            font-size: var(--font-size-sm);
+            color: var(--color-text-secondary);
+            font-weight: var(--font-weight-medium);
+        }
+
+        /* Navigation Buttons */
+        .form-navigation {
+            display: flex;
+            justify-content: space-between;
+            gap: var(--space-12);
+            margin-top: var(--space-24);
+            padding-top: var(--space-24);
+            border-top: 1px solid var(--color-card-border-inner);
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: var(--space-12);
+        }
+
+        /* Results */
+        .results-card {
+            background: var(--color-bg-1);
+            padding: var(--space-24);
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--space-24);
+        }
+
+        .result-item {
+            display: flex;
+            justify-content: space-between;
+            padding: var(--space-12) 0;
+            border-bottom: 1px solid var(--color-card-border-inner);
+        }
+
+        .result-item:last-child {
+            border-bottom: none;
+        }
+
+        .result-label {
+            font-weight: var(--font-weight-medium);
+        }
+
+        .result-value {
+            font-weight: var(--font-weight-semibold);
+            color: var(--color-primary);
+        }
+
+        .final-result {
+            text-align: center;
+            padding: var(--space-32);
+            background: var(--color-surface);
+            border-radius: var(--radius-lg);
+            border: 2px solid var(--color-card-border);
+            margin: var(--space-24) 0;
+        }
+
+        .final-result.approved {
+            border-color: var(--color-success);
+            background: rgba(var(--color-success-rgb), 0.1);
+        }
+
+        .final-result.rejected {
+            border-color: var(--color-error);
+            background: rgba(var(--color-error-rgb), 0.1);
+        }
+
+        .result-icon {
+            font-size: 48px;
+            margin-bottom: var(--space-16);
+        }
+
+        .result-title {
+            font-size: var(--font-size-3xl);
+            margin-bottom: var(--space-8);
+        }
+
+        .approved .result-title {
+            color: var(--color-success);
+        }
+
+        .rejected .result-title {
+            color: var(--color-error);
+        }
+
+        .result-description {
+            color: var(--color-text-secondary);
+            margin: 0;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        /* Aspirants Table */
+        .aspirants-section {
+            position: sticky;
+            top: var(--space-16);
+            align-self: start;
+        }
+
+        .aspirants-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: var(--font-size-sm);
+            margin-top: var(--space-16);
+        }
+
+        .aspirants-table th,
+        .aspirants-table td {
+            padding: var(--space-12);
+            text-align: left;
+            border-bottom: 1px solid var(--color-card-border-inner);
+        }
+
+        .aspirants-table th {
+            background: var(--color-bg-2);
+            font-weight: var(--font-weight-semibold);
+            position: sticky;
+            top: 0;
+        }
+
+        .aspirants-table tbody tr:hover {
+            background: var(--color-bg-1);
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-4);
+            padding: var(--space-4) var(--space-8);
+            border-radius: var(--radius-full);
+            font-weight: var(--font-weight-medium);
+            font-size: var(--font-size-xs);
+        }
+
+        .status-badge.approved {
+            background: rgba(var(--color-success-rgb), 0.15);
+            color: var(--color-success);
+            border: 1px solid rgba(var(--color-success-rgb), 0.25);
+        }
+
+        .status-badge.rejected {
+            background: rgba(var(--color-error-rgb), 0.15);
+            color: var(--color-error);
+            border: 1px solid rgba(var(--color-error-rgb), 0.25);
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: var(--space-4);
+        }
+
+        .btn-icon {
+            padding: var(--space-6) var(--space-10);
+            min-height: auto;
+            font-size: var(--font-size-sm);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: var(--space-32);
+            color: var(--color-text-secondary);
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            padding: var(--space-16);
+            overflow-y: auto;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--color-surface);
+            border-radius: var(--radius-lg);
+            max-width: 700px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--color-card-border);
+        }
+
+        .modal-header {
+            padding: var(--space-20);
+            border-bottom: 1px solid var(--color-card-border-inner);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-header h3 {
+            margin: 0;
+        }
+
+        .modal-body {
+            padding: var(--space-20);
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: var(--font-size-2xl);
+            cursor: pointer;
+            color: var(--color-text-secondary);
+            padding: var(--space-4);
+            line-height: 1;
+            transition: color var(--duration-fast) var(--ease-standard);
+        }
+
+        .modal-close:hover {
+            color: var(--color-text);
+        }
+
+        .detail-section {
+            margin-bottom: var(--space-20);
+        }
+
+        .detail-section h4 {
+            margin-bottom: var(--space-12);
+            padding-bottom: var(--space-8);
+            border-bottom: 1px solid var(--color-card-border-inner);
+        }
+
+        .detail-item {
+            display: flex;
+            justify-content: space-between;
+            padding: var(--space-8) 0;
+            font-size: var(--font-size-sm);
+        }
+
+        .detail-label {
+            color: var(--color-text-secondary);
+        }
+
+        .detail-value {
+            font-weight: var(--font-weight-medium);
+        }
+
+        .success-message {
+            background: rgba(var(--color-success-rgb), 0.15);
+            color: var(--color-success);
+            padding: var(--space-12);
+            border-radius: var(--radius-base);
+            border: 1px solid rgba(var(--color-success-rgb), 0.25);
+            margin-bottom: var(--space-16);
+            display: none;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 640px) {
+            .app-container {
+                padding: var(--space-12);
+            }
+
+            .header h1 {
+                font-size: var(--font-size-2xl);
+            }
+
+            .form-card {
+                padding: var(--space-16);
+            }
+
+            .stepper {
+                margin-bottom: var(--space-16);
+            }
+
+            .step {
+                min-width: 60px;
+            }
+
+            .step-circle {
+                width: 32px;
+                height: 32px;
+                font-size: var(--font-size-sm);
+            }
+
+            .step-label {
+                font-size: 10px;
+            }
+
+            .form-navigation {
+                flex-direction: column;
+            }
+
+            .nav-buttons {
+                width: 100%;
+            }
+
+            .btn {
+                flex: 1;
+            }
+
+            .score-group {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .score-input {
+                width: 100%;
+            }
+        }
+    </style>
+    <style type="text/css" id="operaUserStyle"></style>
+</head>
+
+<body>
+    <div class="app-container">
+        <div class="header">
+            <h1>Sistema de Evaluación de Aspirantes</h1>
+            <p>Global Innovators Corp.</p>
+        </div>
+
+        <div class="main-layout">
+            <!-- LEFT COLUMN: EVALUATION FORM -->
+            <div class="form-section">
+                <h2 class="section-title">📝 FORMULARIO DE EVALUACIÓN</h2>
+                <div id="success-message" class="success-message"></div>
+
+                <!-- Stepper -->
+                <div class="stepper" id="stepper">
+                    <div class="step active" data-step="1">
+                        <div class="step-circle">1</div>
+                        <div class="step-label">Datos</div>
+                    </div>
+                    <div class="step" data-step="2">
+                        <div class="step-circle">2</div>
+                        <div class="step-label">Postgrado</div>
+                    </div>
+                    <div class="step" data-step="3">
+                        <div class="step-circle">3</div>
+                        <div class="step-label">Pregrado</div>
+                    </div>
+                    <div class="step" data-step="4">
+                        <div class="step-circle">4</div>
+                        <div class="step-label">Aptitudes</div>
+                    </div>
+                    <div class="step" data-step="5">
+                        <div class="step-circle">5</div>
+                        <div class="step-label">Psicológica</div>
+                    </div>
+                    <div class="step" data-step="6">
+                        <div class="step-circle">6</div>
+                        <div class="step-label">Prod. Cient.</div>
+                    </div>
+                    <div class="step" data-step="7">
+                        <div class="step-circle">7</div>
+                        <div class="step-label">Méritos</div>
+                    </div>
+                    <div class="step" data-step="8">
+                        <div class="step-circle">8</div>
+                        <div class="step-label">Escrita</div>
+                    </div>
+                    <div class="step" data-step="9">
+                        <div class="step-circle">9</div>
+                        <div class="step-label">Oral</div>
+                    </div>
+                    <div class="step" data-step="10">
+                        <div class="step-circle">10</div>
+                        <div class="step-label">Resultado</div>
+                    </div>
+                </div>
+
+                <!-- Step 1: Datos del Aspirante -->
+                <div class="form-card step-content" id="step-1">
+                    <h2>Paso 1: Datos del Aspirante</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Nombre Completo<span class="required">*</span></label>
+                            <input type="text" class="form-control" id="nombre" required="">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Cédula <span class="required">*</span></label>
+                            <input type="text" class="form-control" id="cedula" placeholder="V-12345678" required="">
+                        </div>
+                    </div>
+                    <div class="form-navigation">
+                        <div></div>
+                        <div class="nav-buttons">
+                            <button class="btn btn--primary" onclick="nextStep()">Siguiente</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Evaluación de Credenciales - Postgrado -->
+                <div class="form-card step-content hidden" id="step-2">
+                    <h2>Paso 2: Evaluación de Credenciales - Postgrado</h2>
+                    <p style="color: var(--color-text-secondary); margin-bottom: var(--space-24);">Máximo: 35 puntos</p>
+
+                    <div class="score-group">
+                        <label>Postgrado en especialidad con tesis</label>
+                        <input type="number" class="form-control score-input" id="postgrado-especialidad" min="0"
+                            max="25" step="0.5" value="0">
+                        <span class="max-points">/ 25</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Otros postgrados universitarios con tesis</label>
+                        <input type="number" class="form-control score-input" id="postgrado-otros" min="0" max="20"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 20</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Cursos postgrado no conducentes a grado</label>
+                        <input type="number" class="form-control score-input" id="postgrado-cursos" min="0" max="6"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 6</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Méritos y reconocimientos trabajo grado</label>
+                        <input type="number" class="form-control score-input" id="postgrado-meritos" min="0" max="5"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 5</span>
+                    </div>
+
+                    <div class="form-navigation">
+                        <div class="nav-buttons">
+                            <button class="btn btn--secondary" onclick="previousStep()">Anterior</button>
+                        </div>
+                        <div class="nav-buttons">
+                            <button class="btn btn--primary" onclick="nextStep()">Siguiente</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Evaluación de Credenciales - Pregrado -->
+                <div class="form-card step-content hidden" id="step-3">
+                    <h2>Paso 3: Evaluación de Credenciales - Pregrado</h2>
+                    <p style="color: var(--color-text-secondary); margin-bottom: var(--space-24);">Máximo: 30 puntos</p>
+
+                    <div class="score-group">
+                        <label>Licenciatura en el área</label>
+                        <input type="number" class="form-control score-input" id="pregrado-licenciatura" min="0"
+                            max="25" step="0.5" value="0">
+                        <span class="max-points">/ 25</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Otros estudios universitarios</label>
+                        <input type="number" class="form-control score-input" id="pregrado-otros" min="0" max="15"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 15</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Diplomas/certificados relevantes</label>
+                        <input type="number" class="form-control score-input" id="pregrado-diplomas" min="0" max="5"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 5</span>
+                    </div>
+
+                    <div class="form-navigation">
+                        <div class="nav-buttons">
+                            <button class="btn btn--secondary" onclick="previousStep()">Anterior</button>
+                        </div>
+                        <div class="nav-buttons">
+                            <button class="btn btn--primary" onclick="nextStep()">Siguiente</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Prueba de Aptitudes -->
+                <div class="form-card step-content hidden" id="step-4">
+                    <h2>Paso 4: Prueba de Aptitudes</h2>
+                    <p style="color: var(--color-text-secondary); margin-bottom: var(--space-24);">Máximo: 20 puntos</p>
+
+                    <div class="score-group">
+                        <label>Comunicación efectiva</label>
+                        <input type="number" class="form-control score-input" id="aptitud-comunicacion" min="0" max="5"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 5</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Trabajo en equipo</label>
+                        <input type="number" class="form-control score-input" id="aptitud-equipo" min="0" max="5"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 5</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Resolución de problemas</label>
+                        <input type="number" class="form-control score-input" id="aptitud-problemas" min="0" max="5"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 5</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Adaptabilidad</label>
+                        <input type="number" class="form-control score-input" id="aptitud-adaptabilidad" min="0" max="5"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 5</span>
+                    </div>
+
+                    <div class="form-navigation">
+                        <div class="nav-buttons">
+                            <button class="btn btn--secondary" onclick="previousStep()">Anterior</button>
+                        </div>
+                        <div class="nav-buttons">
+                            <button class="btn btn--primary" onclick="nextStep()">Siguiente</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5: Evaluación Psicológica e Entrevista -->
+                <div class="form-card step-content hidden" id="step-5">
+                    <h2>Paso 5: Evaluación Psicológica e Entrevista</h2>
+                    <p style="color: var(--color-text-secondary); margin-bottom: var(--space-24);">Máximo: 15 puntos</p>
+
+                    <div class="score-group">
+                        <label>Estabilidad emocional</label>
+                        <input type="number" class="form-control score-input" id="psico-estabilidad" min="0" max="5"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 5</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Motivación para el puesto</label>
+                        <input type="number" class="form-control score-input" id="psico-motivacion" min="0" max="5"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 5</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Competencia técnica demostrada</label>
+                        <input type="number" class="form-control score-input" id="psico-competencia" min="0" max="5"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 5</span>
+                    </div>
+
+                    <div class="form-navigation">
+                        <div class="nav-buttons">
+                            <button class="btn btn--secondary" onclick="previousStep()">Anterior</button>
+                        </div>
+                        <div class="nav-buttons">
+                            <button class="btn btn--primary" onclick="nextStep()">Siguiente</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 6: Evaluación de Producción Científica -->
+                <div class="form-card step-content hidden" id="step-6">
+                    <h2>Paso 6: Evaluación de Producción Científica (CO-5.2)</h2>
+                    <p style="color: var(--color-text-secondary); margin-bottom: var(--space-24);">Máximo: 15 puntos (se
+                        toma el mayor puntaje)</p>
+
+                    <div class="score-group">
+                        <label>Libros/textos con comité editorial (autor único)</label>
+                        <input type="number" class="form-control score-input" id="prod-libros-comite" min="0" max="15"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 15</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Libros/textos sin comité editorial (autor único)</label>
+                        <input type="number" class="form-control score-input" id="prod-libros-sin" min="0" max="12"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 12</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Artículos en revistas arbitradas/indexadas (autor único)</label>
+                        <input type="number" class="form-control score-input" id="prod-art-arbitradas" min="0" max="10"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 10</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Artículos en revistas arbitradas no indexadas (autor único)</label>
+                        <input type="number" class="form-control score-input" id="prod-art-no-index" min="0" max="6"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 6</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Artículos en revistas no arbitradas (autor único)</label>
+                        <input type="number" class="form-control score-input" id="prod-art-no-arb" min="0" max="4"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 4</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Otros artículos con respaldo institucional (autor único)</label>
+                        <input type="number" class="form-control score-input" id="prod-otros" min="0" max="3" step="0.5"
+                            value="0">
+                        <span class="max-points">/ 3</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Artículos en memorias de congresos (internacional)</label>
+                        <input type="number" class="form-control score-input" id="prod-memorias" min="0" max="10"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 10</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Ponencias en eventos científicos (internacional)</label>
+                        <input type="number" class="form-control score-input" id="prod-ponencias" min="0" max="6"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 6</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Patentes registradas (internacional)</label>
+                        <input type="number" class="form-control score-input" id="prod-patentes" min="0" max="15"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 15</span>
+                    </div>
+
+                    <div class="form-navigation">
+                        <div class="nav-buttons">
+                            <button class="btn btn--secondary" onclick="previousStep()">Anterior</button>
+                        </div>
+                        <div class="nav-buttons">
+                            <button class="btn btn--primary" onclick="nextStep()">Siguiente</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 7: Méritos y Experiencia Académica y Profesional -->
+                <div class="form-card step-content hidden" id="step-7">
+                    <h2>Paso 7: Méritos y Experiencia Académica y Profesional (CO-5.3)</h2>
+                    <p style="color: var(--color-text-secondary); margin-bottom: var(--space-24);">Máximo: 20 puntos</p>
+
+                    <div class="score-group">
+                        <label>Docencia/Investigación/Extensión en área (hasta 6 años, 2 pts/año)</label>
+                        <input type="number" class="form-control score-input" id="mer-docencia" min="0" max="12"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 12</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Premios/reconocimientos (2 pts/premio, máx 4)</label>
+                        <input type="number" class="form-control score-input" id="mer-premios" min="0" max="8"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 8</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Experiencia profesional en área objeto (hasta 6 años, 1 pto/6 meses)</label>
+                        <input type="number" class="form-control score-input" id="mer-exp-area" min="0" max="6"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 6</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Experiencia profesional en otras áreas (hasta 3 años, 0.5 pto/6 meses)</label>
+                        <input type="number" class="form-control score-input" id="mer-exp-otras" min="0" max="3"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 3</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Premios/distinciones laborales (máx 4 premios)</label>
+                        <input type="number" class="form-control score-input" id="mer-dist-lab" min="0" max="4"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 4</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Dirección institutos/departamentos (hasta 3 años, 1 pto/6 meses)</label>
+                        <input type="number" class="form-control score-input" id="mer-direccion" min="0" max="6"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 6</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Pasantías profesionales en área objeto (máx 4, 0.5 pto/6 meses)</label>
+                        <input type="number" class="form-control score-input" id="mer-pasantias-area" min="0" max="4"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 4</span>
+                    </div>
+
+                    <div class="score-group">
+                        <label>Pasantías en otras áreas (máx 2, 0.5 pto/6 meses)</label>
+                        <input type="number" class="form-control score-input" id="mer-pasantias-otras" min="0" max="2"
+                            step="0.5" value="0">
+                        <span class="max-points">/ 2</span>
+                    </div>
+
+                    <div class="form-navigation">
+                        <div class="nav-buttons">
+                            <button class="btn btn--secondary" onclick="previousStep()">Anterior</button>
+                        </div>
+                        <div class="nav-buttons">
+                            <button class="btn btn--primary" onclick="nextStep()">Siguiente</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 8: Prueba de Conocimientos - Escrita -->
+                <div class="form-card step-content hidden" id="step-8">
+                    <h2>Paso 8: Prueba de Conocimientos - Escrita</h2>
+                    <p style="color: var(--color-text-secondary); margin-bottom: var(--space-24);">Rango: 0 - 20 puntos
+                    </p>
+
+                    <div class="form-group">
+                        <label class="form-label">Puntuación obtenida <span class="required">*</span></label>
+                        <input type="number" class="form-control" id="conocimiento-escrito" min="0" max="20" step="0.01"
+                            value="0" required="">
+                        <small style="color: var(--color-text-secondary);">Nota mínima aprobatoria: 12/20 (60%)</small>
+                    </div>
+
+                    <div class="form-navigation">
+                        <div class="nav-buttons">
+                            <button class="btn btn--secondary" onclick="previousStep()">Anterior</button>
+                        </div>
+                        <div class="nav-buttons">
+                            <button class="btn btn--primary" onclick="nextStep()">Siguiente</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 9: Prueba de Conocimientos - Oral/Práctica -->
+                <div class="form-card step-content hidden" id="step-9">
+                    <h2>Paso 9: Prueba de Conocimientos - Oral/Práctica</h2>
+                    <p style="color: var(--color-text-secondary); margin-bottom: var(--space-24);">Rango: 0 - 20 puntos
+                    </p>
+
+                    <div class="form-group">
+                        <label class="form-label">Puntuación obtenida <span class="required">*</span></label>
+                        <input type="number" class="form-control" id="conocimiento-oral" min="0" max="20" step="0.01"
+                            value="0" required="">
+                        <small style="color: var(--color-text-secondary);">Nota mínima aprobatoria: 12/20 (60%)</small>
+                    </div>
+
+                    <div class="form-navigation">
+                        <div class="nav-buttons">
+                            <button class="btn btn--secondary" onclick="previousStep()">Anterior</button>
+                        </div>
+                        <div class="nav-buttons">
+                            <button class="btn btn--primary" onclick="calculateResults()">Ver Resultados</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 10: Resultados -->
+                <div class="form-card step-content hidden" id="step-10">
+                    <h2>Paso 10: Resultado Final</h2>
+
+                    <div class="results-card">
+                        <h3 style="margin-bottom: var(--space-16);">Resumen de Evaluación</h3>
+
+                        <div class="result-item">
+                            <span class="result-label">Aspirante:</span>
+                            <span class="result-value" id="result-nombre"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Cédula:</span>
+                            <span class="result-value" id="result-cedula"></span>
+                        </div>
+                    </div>
+
+                    <div class="results-card" style="margin-top: var(--space-16);">
+                        <h3 style="margin-bottom: var(--space-16);">Puntuaciones Detalladas</h3>
+
+                        <div class="result-item">
+                            <span class="result-label">Evaluación de Credenciales - Postgrado:</span>
+                            <span class="result-value" id="result-postgrado"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Evaluación de Credenciales - Pregrado:</span>
+                            <span class="result-value" id="result-pregrado"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Producción Científica (CO-5.2):</span>
+                            <span class="result-value" id="result-prod-cientifica"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Méritos y Experiencia (CO-5.3):</span>
+                            <span class="result-value" id="result-meritos"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Credenciales Total:</span>
+                            <span class="result-value" id="result-credenciales"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Prueba de Aptitudes:</span>
+                            <span class="result-value" id="result-aptitudes"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Evaluación Psicológica:</span>
+                            <span class="result-value" id="result-psicologica"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Prueba de Conocimientos - Escrita:</span>
+                            <span class="result-value" id="result-escrito"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Prueba de Conocimientos - Oral:</span>
+                            <span class="result-value" id="result-oral"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Conocimientos Promedio:</span>
+                            <span class="result-value" id="result-conocimientos"></span>
+                        </div>
+                    </div>
+
+                    <div class="results-card" style="margin-top: var(--space-16);">
+                        <h3 style="margin-bottom: var(--space-16);">Ponderación Global</h3>
+
+                        <div class="result-item">
+                            <span class="result-label">Credenciales (40%):</span>
+                            <span class="result-value" id="result-pond-credenciales"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Aptitudes (10%):</span>
+                            <span class="result-value" id="result-pond-aptitudes"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Psicológica (10%):</span>
+                            <span class="result-value" id="result-pond-psicologica"></span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Conocimientos (40%):</span>
+                            <span class="result-value" id="result-pond-conocimientos"></span>
+                        </div>
+                        <div class="result-item"
+                            style="font-size: var(--font-size-lg); padding-top: var(--space-16); margin-top: var(--space-16); border-top: 2px solid var(--color-card-border-inner);">
+                            <span class="result-label">PUNTAJE FINAL:</span>
+                            <span class="result-value" id="result-total"
+                                style="font-size: var(--font-size-2xl);"></span>
+                        </div>
+                    </div>
+
+                    <div class="final-result" id="final-verdict">
+                        <div class="result-icon" id="result-icon"></div>
+                        <h3 class="result-title" id="result-status"></h3>
+                        <p class="result-description" id="result-message"></p>
+                    </div>
+
+                    <div class="form-navigation">
+                        <div class="nav-buttons">
+                            <button class="btn btn--secondary" onclick="previousStep()">Anterior</button>
+                        </div>
+                        <div class="nav-buttons">
+                            <button class="btn btn--primary" onclick="saveEvaluation()">💾 GUARDAR EVALUACIÓN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN: ASPIRANTS LIST -->
+            <div class="aspirants-section">
+                <h2 class="section-title">👥 ASPIRANTES EVALUADOS</h2>
+                <div class="card">
+                    <div id="aspirants-list" style="overflow-x: auto;">
+                        <div class="empty-state">
+                            <p>No hay aspirantes evaluados aún.<br>Complete el formulario y guarde una evaluación.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal for detailed view -->
+        <div id="detail-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Detalles de Evaluación</h3>
+                    <button class="modal-close" onclick="closeModal()">×</button>
+                </div>
+                <div class="modal-body" id="modal-body">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentStep = 1;
+        const totalSteps = 10;
+        const evaluationData = {};
+        let aspirantsList = [];
+
+        function updateStepper() {
+            const steps = document.querySelectorAll('.step');
+            steps.forEach((step, index) => {
+                const stepNumber = index + 1;
+                step.classList.remove('active', 'completed');
+
+                if (stepNumber < currentStep) {
+                    step.classList.add('completed');
+                } else if (stepNumber === currentStep) {
+                    step.classList.add('active');
+                }
+            });
+        }
+
+        function showStep(stepNumber) {
+            document.querySelectorAll('.step-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+
+            document.getElementById(`step-${stepNumber}`).classList.remove('hidden');
+            currentStep = stepNumber;
+            updateStepper();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function validateStep(stepNumber) {
+            let isValid = true;
+            let errorMessage = '';
+
+            if (stepNumber === 1) {
+                const nombre = document.getElementById('nombre').value.trim();
+                const cedula = document.getElementById('cedula').value.trim();
+                if (!nombre || nombre.length < 3) {
+                    errorMessage = 'Por favor ingrese un nombre válido (mínimo 3 caracteres)';
+                    isValid = false;
+                } else if (!/^[a-záéíóúñ\s]+$/i.test(nombre)) {
+                    errorMessage = 'El nombre solo puede contener letras y espacios';
+                    isValid = false;
+                } else if (!cedula || !/^[VEve]-?\d{5,8}$/i.test(cedula)) {
+                    errorMessage = 'Por favor ingrese una cédula válida (formato: V-12345678)';
+                    isValid = false;
+                }
+
+                const cedulaFormatted = cedula.toUpperCase().replace('-', '');
+                const isDuplicate = aspirantsList.some(a => a.cedula.replace('-', '') === cedulaFormatted);
+
+                if (isDuplicate) {
+                    errorMessage = 'Ya existe un aspirante registrado con esta cédula';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    evaluationData.nombre = nombre;
+                    evaluationData.cedula = cedula.toUpperCase();
+                }
+            } else if (stepNumber === 2) {
+                const especialidad = parseFloat(document.getElementById('postgrado-especialidad').value) || 0;
+                const otros = parseFloat(document.getElementById('postgrado-otros').value) || 0;
+                const cursos = parseFloat(document.getElementById('postgrado-cursos').value) || 0;
+                const meritos = parseFloat(document.getElementById('postgrado-meritos').value) || 0;
+
+                if (especialidad < 0 || especialidad > 25) {
+                    errorMessage = 'Postgrado especialidad debe estar entre 0 y 25';
+                    isValid = false;
+                } else if (otros < 0 || otros > 20) {
+                    errorMessage = 'Otros postgrados debe estar entre 0 y 20';
+                    isValid = false;
+                } else if (cursos < 0 || cursos > 6) {
+                    errorMessage = 'Cursos postgrado debe estar entre 0 y 6';
+                    isValid = false;
+                } else if (meritos < 0 || meritos > 5) {
+                    errorMessage = 'Méritos debe estar entre 0 y 5';
+                    isValid = false;
+                }
+
+                const total = especialidad + otros + cursos + meritos;
+                if (total > 35) {
+                    errorMessage = 'El total de CO-5 no puede superar 35 puntos';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    evaluationData.postgrado = { especialidad, otros, cursos, meritos, total };
+                }
+            } else if (stepNumber === 3) {
+                const licenciatura = parseFloat(document.getElementById('pregrado-licenciatura').value) || 0;
+                const otros = parseFloat(document.getElementById('pregrado-otros').value) || 0;
+                const diplomas = parseFloat(document.getElementById('pregrado-diplomas').value) || 0;
+
+                if (licenciatura < 0 || licenciatura > 25) {
+                    errorMessage = 'Licenciatura debe estar entre 0 y 25';
+                    isValid = false;
+                } else if (otros < 0 || otros > 15) {
+                    errorMessage = 'Otros estudios debe estar entre 0 y 15';
+                    isValid = false;
+                } else if (diplomas < 0 || diplomas > 5) {
+                    errorMessage = 'Diplomas debe estar entre 0 y 5';
+                    isValid = false;
+                }
+
+                const total = licenciatura + otros + diplomas;
+                if (total > 30) {
+                    errorMessage = 'El total de CO-5.1 no puede superar 30 puntos';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    evaluationData.pregrado = { licenciatura, otros, diplomas, total };
+                }
+            } else if (stepNumber === 4) {
+                const comunicacion = parseFloat(document.getElementById('aptitud-comunicacion').value) || 0;
+                const equipo = parseFloat(document.getElementById('aptitud-equipo').value) || 0;
+                const problemas = parseFloat(document.getElementById('aptitud-problemas').value) || 0;
+                const adaptabilidad = parseFloat(document.getElementById('aptitud-adaptabilidad').value) || 0;
+
+                if (comunicacion < 0 || comunicacion > 5 || equipo < 0 || equipo > 5 ||
+                    problemas < 0 || problemas > 5 || adaptabilidad < 0 || adaptabilidad > 5) {
+                    errorMessage = 'Cada aspecto de aptitudes debe estar entre 0 y 5';
+                    isValid = false;
+                }
+
+                const total = comunicacion + equipo + problemas + adaptabilidad;
+                if (total > 20) {
+                    errorMessage = 'El total de CO-6 no puede superar 20 puntos';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    evaluationData.aptitudes = { comunicacion, equipo, problemas, adaptabilidad, total };
+                }
+            } else if (stepNumber === 5) {
+                const estabilidad = parseFloat(document.getElementById('psico-estabilidad').value) || 0;
+                const motivacion = parseFloat(document.getElementById('psico-motivacion').value) || 0;
+                const competencia = parseFloat(document.getElementById('psico-competencia').value) || 0;
+
+                if (estabilidad < 0 || estabilidad > 5 || motivacion < 0 || motivacion > 5 ||
+                    competencia < 0 || competencia > 5) {
+                    errorMessage = 'Cada aspecto psicológico debe estar entre 0 y 5';
+                    isValid = false;
+                }
+
+                const total = estabilidad + motivacion + competencia;
+                if (total > 15) {
+                    errorMessage = 'El total de CO-7 no puede superar 15 puntos';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    evaluationData.psicologica = { estabilidad, motivacion, competencia, total };
+                }
+            } else if (stepNumber === 6) {
+                const librosComite = parseFloat(document.getElementById('prod-libros-comite').value) || 0;
+                const librosSin = parseFloat(document.getElementById('prod-libros-sin').value) || 0;
+                const artArbitradas = parseFloat(document.getElementById('prod-art-arbitradas').value) || 0;
+                const artNoIndex = parseFloat(document.getElementById('prod-art-no-index').value) || 0;
+                const artNoArb = parseFloat(document.getElementById('prod-art-no-arb').value) || 0;
+                const otros = parseFloat(document.getElementById('prod-otros').value) || 0;
+                const memorias = parseFloat(document.getElementById('prod-memorias').value) || 0;
+                const ponencias = parseFloat(document.getElementById('prod-ponencias').value) || 0;
+                const patentes = parseFloat(document.getElementById('prod-patentes').value) || 0;
+
+                if (librosComite < 0 || librosComite > 15 || librosSin < 0 || librosSin > 12 ||
+                    artArbitradas < 0 || artArbitradas > 10 || artNoIndex < 0 || artNoIndex > 6 ||
+                    artNoArb < 0 || artNoArb > 4 || otros < 0 || otros > 3 ||
+                    memorias < 0 || memorias > 10 || ponencias < 0 || ponencias > 6 ||
+                    patentes < 0 || patentes > 15) {
+                    errorMessage = 'Cada aspecto debe estar dentro de su rango válido';
+                    isValid = false;
+                }
+
+                const total = Math.max(librosComite, librosSin, artArbitradas, artNoIndex, artNoArb, otros, memorias, ponencias, patentes);
+                if (total > 15) {
+                    errorMessage = 'El puntaje de producción científica no puede superar 15 puntos';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    evaluationData.produccionCientifica = { librosComite, librosSin, artArbitradas, artNoIndex, artNoArb, otros, memorias, ponencias, patentes, total };
+                }
+            } else if (stepNumber === 7) {
+                const docencia = parseFloat(document.getElementById('mer-docencia').value) || 0;
+                const premios = parseFloat(document.getElementById('mer-premios').value) || 0;
+                const expArea = parseFloat(document.getElementById('mer-exp-area').value) || 0;
+                const expOtras = parseFloat(document.getElementById('mer-exp-otras').value) || 0;
+                const distLab = parseFloat(document.getElementById('mer-dist-lab').value) || 0;
+                const direccion = parseFloat(document.getElementById('mer-direccion').value) || 0;
+                const pasantiasArea = parseFloat(document.getElementById('mer-pasantias-area').value) || 0;
+                const pasantiasOtras = parseFloat(document.getElementById('mer-pasantias-otras').value) || 0;
+
+                if (docencia < 0 || docencia > 12 || premios < 0 || premios > 8 ||
+                    expArea < 0 || expArea > 6 || expOtras < 0 || expOtras > 3 ||
+                    distLab < 0 || distLab > 4 || direccion < 0 || direccion > 6 ||
+                    pasantiasArea < 0 || pasantiasArea > 4 || pasantiasOtras < 0 || pasantiasOtras > 2) {
+                    errorMessage = 'Cada aspecto debe estar dentro de su rango válido';
+                    isValid = false;
+                }
+
+                const total = docencia + premios + expArea + expOtras + distLab + direccion + pasantiasArea + pasantiasOtras;
+                if (total > 20) {
+                    errorMessage = 'El total de méritos y experiencia no puede superar 20 puntos';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    evaluationData.meritosExperiencia = { docencia, premios, expArea, expOtras, distLab, direccion, pasantiasArea, pasantiasOtras, total };
+                }
+            } else if (stepNumber === 8) {
+                const escrito = parseFloat(document.getElementById('conocimiento-escrito').value) || 0;
+
+                if (escrito < 0 || escrito > 20) {
+                    errorMessage = 'La puntuación debe estar entre 0 y 20';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    evaluationData.conocimientoEscrito = escrito;
+                }
+            } else if (stepNumber === 9) {
+                const oral = parseFloat(document.getElementById('conocimiento-oral').value) || 0;
+
+                if (oral < 0 || oral > 20) {
+                    errorMessage = 'La puntuación debe estar entre 0 y 20';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    evaluationData.conocimientoOral = oral;
+                }
+            }
+
+            if (!isValid) {
+                alert(errorMessage);
+            }
+
+            return isValid;
+        }
+
+        function nextStep() {
+            if (validateStep(currentStep)) {
+                if (currentStep < totalSteps) {
+                    showStep(currentStep + 1);
+                }
+            }
+        }
+
+        function previousStep() {
+            if (currentStep > 1) {
+                showStep(currentStep - 1);
+            }
+        }
+
+        function calculateResults() {
+            if (!validateStep(9)) {
+                return;
+            }
+
+            // Calcular totales
+            const credencialesTotal = evaluationData.postgrado.total + evaluationData.pregrado.total + evaluationData.produccionCientifica.total + evaluationData.meritosExperiencia.total;
+            const aptitudesTotal = evaluationData.aptitudes.total;
+            const psicologicaTotal = evaluationData.psicologica.total;
+            const conocimientosPromedio = (evaluationData.conocimientoEscrito + evaluationData.conocimientoOral) / 2;
+
+            // Ponderaciones
+            const credencialesPonderado = (credencialesTotal / 100) * 40;
+            const aptitudesPonderado = (aptitudesTotal / 20) * 10;
+            const psicologicaPonderado = (psicologicaTotal / 15) * 10;
+            const conocimientosPonderado = (conocimientosPromedio / 20) * 40;
+
+            const puntajeFinal = credencialesPonderado + aptitudesPonderado + psicologicaPonderado + conocimientosPonderado;
+
+            // Mostrar resultados
+            document.getElementById('result-nombre').textContent = evaluationData.nombre;
+            document.getElementById('result-cedula').textContent = evaluationData.cedula;
+            document.getElementById('result-postgrado').textContent = `${evaluationData.postgrado.total.toFixed(2)} / 35`;
+            document.getElementById('result-pregrado').textContent = `${evaluationData.pregrado.total.toFixed(2)} / 30`;
+            document.getElementById('result-prod-cientifica').textContent = `${evaluationData.produccionCientifica.total.toFixed(2)} / 15`;
+            document.getElementById('result-meritos').textContent = `${evaluationData.meritosExperiencia.total.toFixed(2)} / 20`;
+            document.getElementById('result-credenciales').textContent = `${credencialesTotal.toFixed(2)} / 100`;
+            document.getElementById('result-aptitudes').textContent = `${aptitudesTotal.toFixed(2)} / 20`;
+            document.getElementById('result-psicologica').textContent = `${psicologicaTotal.toFixed(2)} / 15`;
+            document.getElementById('result-escrito').textContent = `${evaluationData.conocimientoEscrito.toFixed(2)} / 20`;
+            document.getElementById('result-oral').textContent = `${evaluationData.conocimientoOral.toFixed(2)} / 20`;
+            document.getElementById('result-conocimientos').textContent = `${conocimientosPromedio.toFixed(2)} / 20`;
+
+            document.getElementById('result-pond-credenciales').textContent = credencialesPonderado.toFixed(2);
+            document.getElementById('result-pond-aptitudes').textContent = aptitudesPonderado.toFixed(2);
+            document.getElementById('result-pond-psicologica').textContent = psicologicaPonderado.toFixed(2);
+            document.getElementById('result-pond-conocimientos').textContent = conocimientosPonderado.toFixed(2);
+            document.getElementById('result-total').textContent = `${puntajeFinal.toFixed(2)} / 100`;
+
+            // Determinar aprobación
+            const finalVerdict = document.getElementById('final-verdict');
+            const resultIcon = document.getElementById('result-icon');
+            const resultStatus = document.getElementById('result-status');
+            const resultMessage = document.getElementById('result-message');
+
+            finalVerdict.classList.remove('approved', 'rejected');
+
+            if (conocimientosPromedio < 12) {
+                finalVerdict.classList.add('rejected');
+                resultIcon.textContent = '❌';
+                resultStatus.textContent = 'NO APROBÓ';
+                resultMessage.textContent = 'No alcanza la nota mínima en Conocimientos (12/20)';
+            } else if (puntajeFinal >= 60) {
+                finalVerdict.classList.add('approved');
+                resultIcon.textContent = '✅';
+                resultStatus.textContent = 'APROBÓ';
+                resultMessage.textContent = 'Cumple con todos los requisitos de evaluación';
+            } else {
+                finalVerdict.classList.add('rejected');
+                resultIcon.textContent = '❌';
+                resultStatus.textContent = 'NO APROBÓ';
+                resultMessage.textContent = 'No alcanza el promedio mínimo requerido (60/100)';
+            }
+
+            evaluationData.resultados = {
+                credencialesTotal,
+                aptitudesTotal,
+                psicologicaTotal,
+                conocimientosPromedio,
+                credencialesPonderado,
+                aptitudesPonderado,
+                psicologicaPonderado,
+                conocimientosPonderado,
+                puntajeFinal,
+                aprobado: conocimientosPromedio >= 12 && puntajeFinal >= 60
+            };
+
+            showStep(10);
+        }
+
+        function exportEvaluation() {
+            const data = evaluationData;
+            const r = data.resultados;
+
+            let content = '==============================================\n';
+            content += 'GLOBAL INNOVATORS CORP.\n';
+            content += 'SISTEMA DE EVALUACIÓN DE ASPIRANTES\n';
+            content += 'REPORTE DE EVALUACIÓN\n';
+            content += '==============================================\n\n';
+
+            content += 'DATOS DEL ASPIRANTE\n';
+            content += '----------------------------------------------\n';
+            content += `Nombre: ${data.nombre}\n`;
+            content += `Cédula: ${data.cedula}\n\n`;
+
+            content += 'EVALUACIÓN DE CREDENCIALES - POSTGRADO\n';
+            content += '----------------------------------------------\n';
+            content += `Postgrado en especialidad con tesis: ${data.postgrado.especialidad} / 25\n`;
+            content += `Otros postgrados universitarios con tesis: ${data.postgrado.otros} / 20\n`;
+            content += `Cursos postgrado no conducentes a grado: ${data.postgrado.cursos} / 6\n`;
+            content += `Méritos y reconocimientos: ${data.postgrado.meritos} / 5\n`;
+            content += `TOTAL POSTGRADO: ${data.postgrado.total.toFixed(2)} / 35\n\n`;
+
+            content += 'EVALUACIÓN DE CREDENCIALES - PREGRADO\n';
+            content += '----------------------------------------------\n';
+            content += `Licenciatura en el área: ${data.pregrado.licenciatura} / 25\n`;
+            content += `Otros estudios universitarios: ${data.pregrado.otros} / 15\n`;
+            content += `Diplomas/certificados relevantes: ${data.pregrado.diplomas} / 5\n`;
+            content += `TOTAL PREGRADO: ${data.pregrado.total.toFixed(2)} / 30\n\n`;
+
+            content += 'PRODUCCIÓN CIENTÍFICA (CO-5.2)\n';
+            content += '----------------------------------------------\n';
+            content += `Libros con comité editorial: ${data.produccionCientifica.librosComite} / 15\n`;
+            content += `Libros sin comité editorial: ${data.produccionCientifica.librosSin} / 12\n`;
+            content += `Artículos arbitradas/indexadas: ${data.produccionCientifica.artArbitradas} / 10\n`;
+            content += `Artículos arbitradas no indexadas: ${data.produccionCientifica.artNoIndex} / 6\n`;
+            content += `Artículos no arbitradas: ${data.produccionCientifica.artNoArb} / 4\n`;
+            content += `Otros artículos: ${data.produccionCientifica.otros} / 3\n`;
+            content += `Memorias de congresos: ${data.produccionCientifica.memorias} / 10\n`;
+            content += `Ponencias: ${data.produccionCientifica.ponencias} / 6\n`;
+            content += `Patentes: ${data.produccionCientifica.patentes} / 15\n`;
+            content += `TOTAL PRODUCCIÓN CIENTÍFICA: ${data.produccionCientifica.total.toFixed(2)} / 15\n\n`;
+
+            content += 'MÉRITOS Y EXPERIENCIA ACADÉMICA Y PROFESIONAL (CO-5.3)\n';
+            content += '----------------------------------------------\n';
+            content += `Docencia/Investigación/Extensión: ${data.meritosExperiencia.docencia} / 12\n`;
+            content += `Premios y reconocimientos: ${data.meritosExperiencia.premios} / 8\n`;
+            content += `Experiencia profesional área objeto: ${data.meritosExperiencia.expArea} / 6\n`;
+            content += `Experiencia profesional otras áreas: ${data.meritosExperiencia.expOtras} / 3\n`;
+            content += `Distinciones laborales: ${data.meritosExperiencia.distLab} / 4\n`;
+            content += `Dirección de institutos: ${data.meritosExperiencia.direccion} / 6\n`;
+            content += `Pasantías área objeto: ${data.meritosExperiencia.pasantiasArea} / 4\n`;
+            content += `Pasantías otras áreas: ${data.meritosExperiencia.pasantiasOtras} / 2\n`;
+            content += `TOTAL MÉRITOS Y EXPERIENCIA: ${data.meritosExperiencia.total.toFixed(2)} / 20\n\n`;
+
+            content += 'PRUEBA DE APTITUDES\n';
+            content += '----------------------------------------------\n';
+            content += `Comunicación efectiva: ${data.aptitudes.comunicacion} / 5\n`;
+            content += `Trabajo en equipo: ${data.aptitudes.equipo} / 5\n`;
+            content += `Resolución de problemas: ${data.aptitudes.problemas} / 5\n`;
+            content += `Adaptabilidad: ${data.aptitudes.adaptabilidad} / 5\n`;
+            content += `TOTAL APTITUDES: ${data.aptitudes.total.toFixed(2)} / 20\n\n`;
+
+            content += 'EVALUACIÓN PSICOLÓGICA E ENTREVISTA\n';
+            content += '----------------------------------------------\n';
+            content += `Estabilidad emocional: ${data.psicologica.estabilidad} / 5\n`;
+            content += `Motivación para el puesto: ${data.psicologica.motivacion} / 5\n`;
+            content += `Competencia técnica demostrada: ${data.psicologica.competencia} / 5\n`;
+            content += `TOTAL PSICOLÓGICA: ${data.psicologica.total.toFixed(2)} / 15\n\n`;
+
+            content += 'PRUEBA DE CONOCIMIENTOS\n';
+            content += '----------------------------------------------\n';
+            content += `Prueba Escrita: ${data.conocimientoEscrito.toFixed(2)} / 20\n`;
+            content += `Prueba Oral/Práctica: ${data.conocimientoOral.toFixed(2)} / 20\n`;
+            content += `PROMEDIO CONOCIMIENTOS: ${r.conocimientosPromedio.toFixed(2)} / 20\n\n`;
+
+            content += 'PONDERACIÓN GLOBAL\n';
+            content += '==============================================\n';
+            content += `Credenciales (40%): ${r.credencialesPonderado.toFixed(2)}\n`;
+            content += `Aptitudes (10%): ${r.aptitudesPonderado.toFixed(2)}\n`;
+            content += `Psicológica (10%): ${r.psicologicaPonderado.toFixed(2)}\n`;
+            content += `Conocimientos (40%): ${r.conocimientosPonderado.toFixed(2)}\n`;
+            content += '----------------------------------------------\n';
+            content += `PUNTAJE FINAL: ${r.puntajeFinal.toFixed(2)} / 100\n\n`;
+
+            content += 'VEREDICTO FINAL\n';
+            content += '==============================================\n';
+            if (r.conocimientosPromedio < 12) {
+                content += 'RESULTADO: ❌ NO APROBÓ\n';
+                content += 'MOTIVO: No alcanza la nota mínima en Conocimientos (12/20)\n';
+            } else if (r.puntajeFinal >= 60) {
+                content += 'RESULTADO: ✅ APROBÓ\n';
+                content += 'MOTIVO: Cumple con todos los requisitos de evaluación\n';
+            } else {
+                content += 'RESULTADO: ❌ NO APROBÓ\n';
+                content += 'MOTIVO: No alcanza el promedio mínimo requerido (60/100)\n';
+            }
+
+            content += '\n==============================================\n';
+            content += `Fecha de evaluación: ${new Date().toLocaleString('es-ES')}\n`;
+            content += '==============================================\n';
+
+            const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `Evaluacion_${data.cedula}_${Date.now()}.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function resetForm() {
+            document.querySelectorAll('input').forEach(input => {
+                if (input.type === 'number') {
+                    input.value = 0;
+                } else {
+                    input.value = '';
+                }
+            });
+            document.querySelectorAll('select').forEach(select => {
+                select.value = '';
+            });
+
+            for (let key in evaluationData) {
+                delete evaluationData[key];
+            }
+
+            showStep(1);
+        }
+
+        function saveEvaluation() {
+            if (!evaluationData.resultados) {
+                alert('Por favor complete todas las etapas de evaluación antes de guardar.');
+                return;
+            }
+
+            const aspirant = {
+                id: Date.now(),
+                nombre: evaluationData.nombre,
+                cedula: evaluationData.cedula,
+                puntajeTotal: evaluationData.resultados.puntajeFinal,
+                aprobado: evaluationData.resultados.aprobado,
+                detalles: JSON.parse(JSON.stringify(evaluationData))
+            };
+
+            aspirantsList.push(aspirant);
+            renderAspirantsList();
+
+            // Show success message
+            const successMsg = document.getElementById('success-message');
+            successMsg.textContent = `✓ Evaluación de ${evaluationData.nombre} guardada exitosamente`;
+            successMsg.classList.add('show');
+            setTimeout(() => {
+                successMsg.classList.remove('show');
+            }, 3000);
+
+            resetForm();
+        }
+
+        function renderAspirantsList() {
+            const container = document.getElementById('aspirants-list');
+
+            if (aspirantsList.length === 0) {
+                container.innerHTML = '<div class="empty-state"><p>No hay aspirantes evaluados aún.<br>Complete el formulario y guarde una evaluación.</p></div>';
+                return;
+            }
+
+            let html = '<table class="aspirants-table">';
+            html += '<thead><tr>';
+            html += '<th>Nombre</th>';
+            html += '<th>Cédula</th>';
+            html += '<th>Puntaje</th>';
+            html += '<th>Estado</th>';
+            html += '<th>Acciones</th>';
+            html += '</tr></thead><tbody>';
+
+            aspirantsList.forEach(aspirant => {
+                const statusClass = aspirant.aprobado ? 'approved' : 'rejected';
+                const statusIcon = aspirant.aprobado ? '✅' : '❌';
+                const statusText = aspirant.aprobado ? 'APROBÓ' : 'NO APROBÓ';
+
+                html += '<tr>';
+                html += `<td>${aspirant.nombre}</td>`;
+                html += `<td>${aspirant.cedula}</td>`;
+                html += `<td><strong>${aspirant.puntajeTotal.toFixed(2)} / 100</strong></td>`;
+                html += `<td><span class="status-badge ${statusClass}">${statusIcon} ${statusText}</span></td>`;
+                html += `<td><div class="action-buttons">`;
+                html += `<button class="btn btn--secondary btn-icon" onclick="viewDetails(${aspirant.id})" title="Ver Respuestas">👁️</button>`;
+                html += `<button class="btn btn--secondary btn-icon" onclick="deleteAspirant(${aspirant.id})" title="Eliminar">🗑️</button>`;
+                html += `</div></td>`;
+                html += '</tr>';
+            });
+
+            html += '</tbody></table>';
+            container.innerHTML = html;
+        }
+
+        function viewDetails(aspirantId) {
+            const aspirant = aspirantsList.find(a => a.id === aspirantId);
+            if (!aspirant) return;
+
+            const data = aspirant.detalles;
+            const r = data.resultados;
+
+            let html = '<div class="detail-section">';
+            html += '<h4>📋 Datos del Aspirante</h4>';
+            html += `<div class="detail-item"><span class="detail-label">Nombre:</span><span class="detail-value">${data.nombre}</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Cédula:</span><span class="detail-value">${data.cedula}</span></div>`;
+            html += '</div>';
+
+            html += '<div class="detail-section">';
+            html += '<h4>🎓 Evaluación de Credenciales - Postgrado (35 pts)</h4>';
+            html += `<div class="detail-item"><span class="detail-label">Postgrado especialidad:</span><span class="detail-value">${data.postgrado.especialidad.toFixed(2)} / 25</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Otros postgrados:</span><span class="detail-value">${data.postgrado.otros.toFixed(2)} / 20</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Cursos postgrado:</span><span class="detail-value">${data.postgrado.cursos.toFixed(2)} / 6</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Méritos:</span><span class="detail-value">${data.postgrado.meritos.toFixed(2)} / 5</span></div>`;
+            html += `<div class="detail-item" style="font-weight: bold; border-top: 1px solid var(--color-card-border-inner); margin-top: 8px; padding-top: 8px;"><span class="detail-label">Total:</span><span class="detail-value">${data.postgrado.total.toFixed(2)} / 35</span></div>`;
+            html += '</div>';
+
+            html += '<div class="detail-section">';
+            html += '<h4>🎓 Evaluación de Credenciales - Pregrado (30 pts)</h4>';
+            html += `<div class="detail-item"><span class="detail-label">Licenciatura:</span><span class="detail-value">${data.pregrado.licenciatura.toFixed(2)} / 25</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Otros estudios:</span><span class="detail-value">${data.pregrado.otros.toFixed(2)} / 15</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Diplomas:</span><span class="detail-value">${data.pregrado.diplomas.toFixed(2)} / 5</span></div>`;
+            html += `<div class="detail-item" style="font-weight: bold; border-top: 1px solid var(--color-card-border-inner); margin-top: 8px; padding-top: 8px;"><span class="detail-label">Total:</span><span class="detail-value">${data.pregrado.total.toFixed(2)} / 30</span></div>`;
+            html += '</div>';
+
+            html += '<div class="detail-section">';
+            html += '<h4>📚 Producción Científica (CO-5.2) - 15 pts</h4>';
+            html += `<div class="detail-item"><span class="detail-label">Libros con comité:</span><span class="detail-value">${data.produccionCientifica.librosComite.toFixed(2)} / 15</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Libros sin comité:</span><span class="detail-value">${data.produccionCientifica.librosSin.toFixed(2)} / 12</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Art. arbitradas/indexadas:</span><span class="detail-value">${data.produccionCientifica.artArbitradas.toFixed(2)} / 10</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Art. arbitradas no indexadas:</span><span class="detail-value">${data.produccionCientifica.artNoIndex.toFixed(2)} / 6</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Art. no arbitradas:</span><span class="detail-value">${data.produccionCientifica.artNoArb.toFixed(2)} / 4</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Otros artículos:</span><span class="detail-value">${data.produccionCientifica.otros.toFixed(2)} / 3</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Memorias congresos:</span><span class="detail-value">${data.produccionCientifica.memorias.toFixed(2)} / 10</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Ponencias:</span><span class="detail-value">${data.produccionCientifica.ponencias.toFixed(2)} / 6</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Patentes:</span><span class="detail-value">${data.produccionCientifica.patentes.toFixed(2)} / 15</span></div>`;
+            html += `<div class="detail-item" style="font-weight: bold; border-top: 1px solid var(--color-card-border-inner); margin-top: 8px; padding-top: 8px;"><span class="detail-label">Total (máximo):</span><span class="detail-value">${data.produccionCientifica.total.toFixed(2)} / 15</span></div>`;
+            html += '</div>';
+
+            html += '<div class="detail-section">';
+            html += '<h4>🏆 Méritos y Experiencia (CO-5.3) - 20 pts</h4>';
+            html += `<div class="detail-item"><span class="detail-label">Docencia/Investigación:</span><span class="detail-value">${data.meritosExperiencia.docencia.toFixed(2)} / 12</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Premios/reconocimientos:</span><span class="detail-value">${data.meritosExperiencia.premios.toFixed(2)} / 8</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Exp. profesional área:</span><span class="detail-value">${data.meritosExperiencia.expArea.toFixed(2)} / 6</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Exp. otras áreas:</span><span class="detail-value">${data.meritosExperiencia.expOtras.toFixed(2)} / 3</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Distinciones laborales:</span><span class="detail-value">${data.meritosExperiencia.distLab.toFixed(2)} / 4</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Dirección institutos:</span><span class="detail-value">${data.meritosExperiencia.direccion.toFixed(2)} / 6</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Pasantías área:</span><span class="detail-value">${data.meritosExperiencia.pasantiasArea.toFixed(2)} / 4</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Pasantías otras:</span><span class="detail-value">${data.meritosExperiencia.pasantiasOtras.toFixed(2)} / 2</span></div>`;
+            html += `<div class="detail-item" style="font-weight: bold; border-top: 1px solid var(--color-card-border-inner); margin-top: 8px; padding-top: 8px;"><span class="detail-label">Total:</span><span class="detail-value">${data.meritosExperiencia.total.toFixed(2)} / 20</span></div>`;
+            html += '</div>';
+
+            html += '<div class="detail-section">';
+            html += '<h4>💪 Prueba de Aptitudes (20 pts)</h4>';
+            html += `<div class="detail-item"><span class="detail-label">Comunicación:</span><span class="detail-value">${data.aptitudes.comunicacion.toFixed(2)} / 5</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Trabajo en equipo:</span><span class="detail-value">${data.aptitudes.equipo.toFixed(2)} / 5</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Resolución problemas:</span><span class="detail-value">${data.aptitudes.problemas.toFixed(2)} / 5</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Adaptabilidad:</span><span class="detail-value">${data.aptitudes.adaptabilidad.toFixed(2)} / 5</span></div>`;
+            html += `<div class="detail-item" style="font-weight: bold; border-top: 1px solid var(--color-card-border-inner); margin-top: 8px; padding-top: 8px;"><span class="detail-label">Total:</span><span class="detail-value">${data.aptitudes.total.toFixed(2)} / 20</span></div>`;
+            html += '</div>';
+
+            html += '<div class="detail-section">';
+            html += '<h4>🧠 Evaluación Psicológica e Entrevista (15 pts)</h4>';
+            html += `<div class="detail-item"><span class="detail-label">Estabilidad emocional:</span><span class="detail-value">${data.psicologica.estabilidad.toFixed(2)} / 5</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Motivación:</span><span class="detail-value">${data.psicologica.motivacion.toFixed(2)} / 5</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Competencia técnica:</span><span class="detail-value">${data.psicologica.competencia.toFixed(2)} / 5</span></div>`;
+            html += `<div class="detail-item" style="font-weight: bold; border-top: 1px solid var(--color-card-border-inner); margin-top: 8px; padding-top: 8px;"><span class="detail-label">Total:</span><span class="detail-value">${data.psicologica.total.toFixed(2)} / 15</span></div>`;
+            html += '</div>';
+
+            html += '<div class="detail-section">';
+            html += '<h4>📚 Prueba de Conocimientos (20 pts c/u)</h4>';
+            html += `<div class="detail-item"><span class="detail-label">Prueba Escrita:</span><span class="detail-value">${data.conocimientoEscrito.toFixed(2)} / 20</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Prueba Oral/Práctica:</span><span class="detail-value">${data.conocimientoOral.toFixed(2)} / 20</span></div>`;
+            html += `<div class="detail-item" style="font-weight: bold; border-top: 1px solid var(--color-card-border-inner); margin-top: 8px; padding-top: 8px;"><span class="detail-label">Promedio:</span><span class="detail-value">${r.conocimientosPromedio.toFixed(2)} / 20</span></div>`;
+            html += '</div>';
+
+            html += '<div class="detail-section">';
+            html += '<h4>📊 Ponderación Global</h4>';
+            html += `<div class="detail-item"><span class="detail-label">Credenciales (40%):</span><span class="detail-value">${r.credencialesPonderado.toFixed(2)}</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Aptitudes (10%):</span><span class="detail-value">${r.aptitudesPonderado.toFixed(2)}</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Psicológica (10%):</span><span class="detail-value">${r.psicologicaPonderado.toFixed(2)}</span></div>`;
+            html += `<div class="detail-item"><span class="detail-label">Conocimientos (40%):</span><span class="detail-value">${r.conocimientosPonderado.toFixed(2)}</span></div>`;
+            html += `<div class="detail-item" style="font-size: var(--font-size-lg); font-weight: bold; border-top: 2px solid var(--color-card-border-inner); margin-top: 12px; padding-top: 12px;"><span class="detail-label">PUNTAJE FINAL:</span><span class="detail-value" style="color: var(--color-primary);">${r.puntajeFinal.toFixed(2)} / 100</span></div>`;
+            html += '</div>';
+
+            html += '<div class="final-result ' + (aspirant.aprobado ? 'approved' : 'rejected') + '">';
+            html += '<div class="result-icon">' + (aspirant.aprobado ? '✅' : '❌') + '</div>';
+            html += '<h3 class="result-title">' + (aspirant.aprobado ? 'APROBÓ' : 'NO APROBÓ') + '</h3>';
+            if (r.conocimientosPromedio < 12) {
+                html += '<p class="result-description">No alcanza la nota mínima en Conocimientos (12/20)</p>';
+            } else if (!aspirant.aprobado) {
+                html += '<p class="result-description">No alcanza el promedio mínimo requerido (60/100)</p>';
+            } else {
+                html += '<p class="result-description">Cumple con todos los requisitos de evaluación</p>';
+            }
+            html += '</div>';
+
+            document.getElementById('modal-body').innerHTML = html;
+            document.getElementById('detail-modal').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('detail-modal').classList.remove('active');
+        }
+
+        function deleteAspirant(aspirantId) {
+            const aspirant = aspirantsList.find(a => a.id === aspirantId);
+            if (!aspirant) return;
+
+            if (confirm(`¿Está seguro de que desea eliminar la evaluación de ${aspirant.nombre}?`)) {
+                aspirantsList = aspirantsList.filter(a => a.id !== aspirantId);
+                renderAspirantsList();
+            }
+        }
+
+        // Close modal when clicking outside
+        document.addEventListener('click', function (event) {
+            const modal = document.getElementById('detail-modal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Initialize
+        updateStepper();
+        renderAspirantsList();
+    </script>
+
+</body>
+
+</html>
